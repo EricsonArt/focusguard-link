@@ -22,7 +22,7 @@ h1{font-size:28px;margin-bottom:4px}h2{font-size:18px;margin-top:30px}a{color:#1
 <ul>
 <li><strong>Account.</strong> Your e-mail address if you register, or an anonymous ID if you continue without an account, plus the name you type. Used to sign you in and to show your name to your partner.</li>
 <li><strong>Partners and requests.</strong> Who is whose accountability partner, and the requests you send to your partner: the name of the app or website, the reason you type, the status, and an optional selfie that you take in the app. Only the partner you chose can see your requests.</li>
-<li><strong>AI unlock chat.</strong> If you try to convince the AI to unlock an app, the text you type is sent to our server and to a language-model provider, which returns a decision.</li>
+<li><strong>AI unlock chat.</strong> If you try to convince the AI to unlock an app, the AI runs on your phone. What you type is not sent anywhere. The first time, the app downloads the AI model file (about 980 MB) from Hugging Face; that download sends only an ordinary web request, with no data about you or your messages.</li>
 <li><strong>Push notifications.</strong> A Firebase Cloud Messaging token, so that you and your partner get a notification about a request.</li>
 <li><strong>Contacts.</strong> Only if you allow it. The app reads your contact list on the phone so that you can pick a person to invite. Contacts are not uploaded to our servers and are not stored by us. You send the invitation yourself by SMS or a messenger.</li>
 <li><strong>Camera.</strong> Only when you take the optional selfie for an unlock request.</li>
@@ -36,7 +36,7 @@ h1{font-size:28px;margin-bottom:4px}h2{font-size:18px;margin-top:30px}a{color:#1
 <p>No ads. No advertising or analytics trackers. We do not sell your data.</p>
 
 <h2>Who processes data for us</h2>
-<p>Google Firebase (sign-in, database, file storage, notifications), Google Play (payments), Vercel (hosting of the AI unlock service) and a language-model provider (AI unlock chat). Data sent over the internet is encrypted in transit.</p>
+<p>Google Firebase (sign-in, database, file storage, notifications), Google Play (payments) and Hugging Face (one-time download of the on-phone AI model). Data sent over the internet is encrypted in transit.</p>
 
 <h2>How long we keep data and how to delete it</h2>
 <p>We keep your data for as long as you have an account. You can delete the account in the app: <em>Settings → Delete account and data</em>. If you have partners, you must first part ways with them. We delete your profile, partner links, the requests you sent and the sign-in account. You can also ask us to delete your data: see <a href="delete-account.html">how to delete your account</a>.</p>
@@ -63,7 +63,7 @@ h1{font-size:28px;margin-bottom:4px}h2{font-size:18px;margin-top:30px}a{color:#1
 <ul>
 <li><strong>Konto.</strong> Adres e-mail, jeśli się rejestrujesz, albo anonimowy identyfikator, jeśli korzystasz bez konta, oraz imię, które wpisujesz. Służą do logowania i do pokazania Twojego imienia partnerowi.</li>
 <li><strong>Partnerzy i prośby.</strong> Kto jest czyim partnerem oraz prośby, które wysyłasz partnerowi: nazwa aplikacji lub strony, wpisany powód, status i opcjonalne selfie zrobione w aplikacji. Prośby widzi tylko wybrany przez Ciebie partner.</li>
-<li><strong>Rozmowa z AI przy odblokowaniu.</strong> Tekst, którym przekonujesz AI, jest wysyłany na nasz serwer i do dostawcy modelu językowego, który zwraca decyzję.</li>
+<li><strong>Rozmowa z AI przy odblokowaniu.</strong> AI, które przekonujesz, działa na Twoim telefonie. To, co piszesz, nigdzie nie jest wysyłane. Za pierwszym razem aplikacja pobiera plik modelu AI (ok. 980 MB) z Hugging Face; to zwykłe pobranie pliku, bez danych o Tobie i bez Twoich wiadomości.</li>
 <li><strong>Powiadomienia.</strong> Token Firebase Cloud Messaging, żebyś Ty i partner dostawali powiadomienia o prośbach.</li>
 <li><strong>Kontakty.</strong> Tylko za Twoją zgodą. Aplikacja czyta listę kontaktów na telefonie, żebyś mógł wybrać osobę do zaproszenia. Kontakty nie są wysyłane na nasze serwery ani przez nas zapisywane. Zaproszenie wysyłasz sam przez SMS lub komunikator.</li>
 <li><strong>Aparat.</strong> Tylko gdy robisz opcjonalne selfie do prośby o odblokowanie.</li>
@@ -77,7 +77,7 @@ h1{font-size:28px;margin-bottom:4px}h2{font-size:18px;margin-top:30px}a{color:#1
 <p>Bez reklam. Bez narzędzi śledzących do reklam i analityki. Nie sprzedajemy danych.</p>
 
 <h2>Kto przetwarza dane w naszym imieniu</h2>
-<p>Google Firebase (logowanie, baza danych, pliki, powiadomienia), Google Play (płatności), Vercel (serwer odblokowania przez AI) oraz dostawca modelu językowego (rozmowa z AI). Dane przesyłane przez internet są szyfrowane.</p>
+<p>Google Firebase (logowanie, baza danych, pliki, powiadomienia), Google Play (płatności) oraz Hugging Face (jednorazowe pobranie modelu AI na telefon). Dane przesyłane przez internet są szyfrowane.</p>
 
 <h2>Jak długo trzymamy dane i jak je usunąć</h2>
 <p>Dane trzymamy, dopóki masz konto. Konto usuniesz w aplikacji: <em>Ustawienia → Usuń konto i dane</em>. Jeśli masz partnerów, najpierw trzeba się z nimi rozstać. Usuwamy profil, połączenia z partnerami, wysłane prośby i konto logowania. Możesz też poprosić nas o usunięcie danych: zobacz <a href="delete-account.html">jak usunąć konto</a>.</p>
